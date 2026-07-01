@@ -1,0 +1,6 @@
+{
+  "name": "Silhouette",
+  "description": "An avant-garde digital fashion platform leveraging AI-powered venue analysis and body-proportions scanning to create personalized silhouette recommendations tailored perfectly to your form and environment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Space+Grotesk:wght@300..700&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Custom Warm Luxury Light Palette Mapping */
+  --color-stone-50: #fcfbfa;   /* Elegant soft ivory / silk */
+  --color-stone-100: #f5f2eb;  /* Premium cream linen */
+  --color-stone-200: #eaddcd;  /* Soft sand warm beige */
+  --color-stone-300: #d5beab;  /* Vintage gold-beige */
+  --color-stone-400: #b99a80;  /* Warm camel */
+  --color-stone-500: #93745d;  /* Roasted almond */
+  --color-stone-600: #735541;  /* Rich chestnut */
+  --color-stone-700: #553e2f;  /* Deep cocoa */
+  --color-stone-800: #3a291f;  /* Dark espresso */
+  --color-stone-900: #1f140e;  /* Warm charcoal black */
+  --color-stone-950: #0f0a07;  /* Deep luxury caviar black */
+}
+
+/* Custom base styles */
+body {
+  background-color: #fbfaf8;   /* Luxurious soft warm cream background */
+  color: #120f0c;              /* Deep luxury espresso black text */
+  font-family: var(--font-sans);
+}
+
+/* Premium subtle dot grid pattern */
+.dot-grid {
+  background-image: radial-gradient(#e4dfd5 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Custom scrollbar for an editorial experience */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #fbfaf8;
+}
+::-webkit-scrollbar-thumb {
+  background: #eadfc9;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #cbba9e;
+}
+
